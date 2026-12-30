@@ -14,3 +14,8 @@ how to extract technical documentation directly from source code.
 
 ## Documentation
 Complete technical documentation is available in the GitHub Wiki.
+
+## Using This Repository
+This project can be used to practice source-based documentation and technical writing.
+Readers can start with the application structure, trace the implementation, and verify findings against the code.
+Contributors should keep documentation consistent with the behavior and configuration described in the source.
